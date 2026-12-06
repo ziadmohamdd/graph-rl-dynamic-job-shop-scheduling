@@ -1,0 +1,6 @@
+{
+  "train_wall_s": 2976.8491880893707,
+  "best_val_return": -8.237249682083874,
+  "epochs": 30,
+  "samples": 19193
+}

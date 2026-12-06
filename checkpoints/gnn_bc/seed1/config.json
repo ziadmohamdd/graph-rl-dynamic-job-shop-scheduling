@@ -1,0 +1,11 @@
+{
+  "encoder": "hetero",
+  "method": "behaviour_cloning",
+  "seed": 1,
+  "epochs": 30,
+  "batch": 256,
+  "lr": 0.001,
+  "hidden": 64,
+  "layers": 3,
+  "heads": 2
+}

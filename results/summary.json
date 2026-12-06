@@ -1,0 +1,3728 @@
+{
+ "n_schedules_checked": 62712,
+ "feasible_rate_all": 1.0,
+ "feasible_rate_main": 1.0,
+ "cpsat": {
+  "mean_makespan": 816.34,
+  "optimal_frac": 1.0,
+  "mean_time_s": 0.273203698
+ },
+ "static_gap_vs_cpsat": {
+  "Ablation: disjunctive graph": [
+   15.255737055067465,
+   0.6631107305901629
+  ],
+  "Ablation: static training": [
+   13.774850810132282,
+   0.5211953619165671
+  ],
+  "CR": [
+   23.591799629959525,
+   0.0
+  ],
+  "EDD": [
+   30.982747167816257,
+   0.0
+  ],
+  "FIFO": [
+   20.637711922705694,
+   0.0
+  ],
+  "GNN-BC (no RL)": [
+   15.013408287425017,
+   0.782892299261425
+  ],
+  "GNN-PPO (proposed)": [
+   14.707558030973397,
+   0.6883098998137456
+  ],
+  "MLP-PPO (no GNN)": [
+   14.669882301095765,
+   0.543466167636386
+  ],
+  "MOR": [
+   17.87973903220375,
+   0.0
+  ],
+  "MWKR": [
+   15.996086601631612,
+   0.0
+  ],
+  "Random": [
+   24.49858444442711,
+   0.5961424212312421
+  ],
+  "SPT": [
+   22.437639876751973,
+   0.0
+  ]
+ },
+ "main": {
+  "makespan": {
+   "Ablation: disjunctive graph|arrival": [
+    1111.728,
+    6.126064805403291
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    1230.7379999999998,
+    4.26745474492693
+   ],
+   "Ablation: disjunctive graph|combined": [
+    1393.132,
+    5.637372614968796
+   ],
+   "Ablation: disjunctive graph|noise": [
+    968.4979999999999,
+    4.273449426400206
+   ],
+   "Ablation: disjunctive graph|static": [
+    941.01,
+    5.476399364546068
+   ],
+   "Ablation: static training|arrival": [
+    1136.916,
+    8.926882434534393
+   ],
+   "Ablation: static training|breakdown": [
+    1224.804,
+    3.4062780274075832
+   ],
+   "Ablation: static training|combined": [
+    1405.468,
+    7.408044276325658
+   ],
+   "Ablation: static training|noise": [
+    958.6299999999999,
+    3.834911993775096
+   ],
+   "Ablation: static training|static": [
+    928.61,
+    4.188884099614105
+   ],
+   "CR|arrival": [
+    1260.65,
+    0.0
+   ],
+   "CR|breakdown": [
+    1341.27,
+    0.0
+   ],
+   "CR|combined": [
+    1576.11,
+    0.0
+   ],
+   "CR|noise": [
+    1037.37,
+    0.0
+   ],
+   "CR|static": [
+    1008.75,
+    0.0
+   ],
+   "EDD|arrival": [
+    1319.99,
+    0.0
+   ],
+   "EDD|breakdown": [
+    1360.42,
+    0.0
+   ],
+   "EDD|combined": [
+    1600.37,
+    0.0
+   ],
+   "EDD|noise": [
+    1078.2,
+    0.0
+   ],
+   "EDD|static": [
+    1068.37,
+    0.0
+   ],
+   "FIFO|arrival": [
+    1202.85,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    1280.2,
+    0.0
+   ],
+   "FIFO|combined": [
+    1477.78,
+    0.0
+   ],
+   "FIFO|noise": [
+    1021.73,
+    0.0
+   ],
+   "FIFO|static": [
+    984.49,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    1141.6,
+    7.362238110792121
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    1234.572,
+    6.368404038689765
+   ],
+   "GNN-BC (no RL)|combined": [
+    1428.932,
+    11.682898612929925
+   ],
+   "GNN-BC (no RL)|noise": [
+    965.7479999999999,
+    6.474157860293513
+   ],
+   "GNN-BC (no RL)|static": [
+    938.9040000000001,
+    6.316461034471733
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    1109.846,
+    3.75258977241058
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    1227.28,
+    3.0512374538864915
+   ],
+   "GNN-PPO (proposed)|combined": [
+    1388.942,
+    4.898108818717708
+   ],
+   "GNN-PPO (proposed)|noise": [
+    968.28,
+    7.61829705380407
+   ],
+   "GNN-PPO (proposed)|static": [
+    936.3299999999999,
+    5.413811042140299
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    1114.598,
+    7.530588954391293
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    1230.2459999999999,
+    5.549917116498168
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    1398.916,
+    4.9612427878506455
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    968.5380000000001,
+    3.098527069431536
+   ],
+   "MLP-PPO (no GNN)|static": [
+    936.1020000000001,
+    4.119037508933355
+   ],
+   "MOR|arrival": [
+    1123.82,
+    0.0
+   ],
+   "MOR|breakdown": [
+    1240.98,
+    0.0
+   ],
+   "MOR|combined": [
+    1412.36,
+    0.0
+   ],
+   "MOR|noise": [
+    984.47,
+    0.0
+   ],
+   "MOR|static": [
+    961.64,
+    0.0
+   ],
+   "MWKR|arrival": [
+    1126.35,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    1234.7,
+    0.0
+   ],
+   "MWKR|combined": [
+    1407.74,
+    0.0
+   ],
+   "MWKR|noise": [
+    983.24,
+    0.0
+   ],
+   "MWKR|static": [
+    946.59,
+    0.0
+   ],
+   "Random|arrival": [
+    1230.5639999999999,
+    6.7634702631119765
+   ],
+   "Random|breakdown": [
+    1316.718,
+    7.0686186769410755
+   ],
+   "Random|combined": [
+    1518.6680000000001,
+    10.244660560506523
+   ],
+   "Random|noise": [
+    1048.0040000000001,
+    4.118371037194144
+   ],
+   "Random|static": [
+    1015.976,
+    4.814663020399249
+   ],
+   "SPT|arrival": [
+    1191.51,
+    0.0
+   ],
+   "SPT|breakdown": [
+    1285.83,
+    0.0
+   ],
+   "SPT|combined": [
+    1475.64,
+    0.0
+   ],
+   "SPT|noise": [
+    1018.92,
+    0.0
+   ],
+   "SPT|static": [
+    999.99,
+    0.0
+   ]
+  },
+  "twt": {
+   "Ablation: disjunctive graph|arrival": [
+    2195.982,
+    40.24328975121179
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    3267.4080000000004,
+    23.667749576163615
+   ],
+   "Ablation: disjunctive graph|combined": [
+    4974.183999999999,
+    32.05626428640723
+   ],
+   "Ablation: disjunctive graph|noise": [
+    1399.8020000000001,
+    29.659564561874447
+   ],
+   "Ablation: disjunctive graph|static": [
+    1280.934,
+    38.59982292705495
+   ],
+   "Ablation: static training|arrival": [
+    2027.922,
+    54.29425724696859
+   ],
+   "Ablation: static training|breakdown": [
+    3314.772,
+    47.55761737093232
+   ],
+   "Ablation: static training|combined": [
+    4935.219999999999,
+    96.22188940152877
+   ],
+   "Ablation: static training|noise": [
+    1385.27,
+    17.714348703805108
+   ],
+   "Ablation: static training|static": [
+    1262.062,
+    18.868374863776673
+   ],
+   "CR|arrival": [
+    2130.26,
+    0.0
+   ],
+   "CR|breakdown": [
+    3538.77,
+    0.0
+   ],
+   "CR|combined": [
+    5295.59,
+    0.0
+   ],
+   "CR|noise": [
+    1517.87,
+    0.0
+   ],
+   "CR|static": [
+    1401.19,
+    0.0
+   ],
+   "EDD|arrival": [
+    2001.73,
+    0.0
+   ],
+   "EDD|breakdown": [
+    3418.59,
+    0.0
+   ],
+   "EDD|combined": [
+    5352.35,
+    0.0
+   ],
+   "EDD|noise": [
+    1422.03,
+    0.0
+   ],
+   "EDD|static": [
+    1302.01,
+    0.0
+   ],
+   "FIFO|arrival": [
+    2452.58,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    3697.84,
+    0.0
+   ],
+   "FIFO|combined": [
+    5545.65,
+    0.0
+   ],
+   "FIFO|noise": [
+    1657.8,
+    0.0
+   ],
+   "FIFO|static": [
+    1492.3,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    1973.9260000000002,
+    54.26381142160963
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    3465.1059999999998,
+    17.808455295168244
+   ],
+   "GNN-BC (no RL)|combined": [
+    5089.442,
+    90.03120553452568
+   ],
+   "GNN-BC (no RL)|noise": [
+    1409.234,
+    28.39483280457908
+   ],
+   "GNN-BC (no RL)|static": [
+    1265.488,
+    9.062440068767318
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    2172.312,
+    63.30435743296045
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    3290.3660000000004,
+    60.85221959797349
+   ],
+   "GNN-PPO (proposed)|combined": [
+    4964.704,
+    82.43513862425418
+   ],
+   "GNN-PPO (proposed)|noise": [
+    1390.226,
+    27.689692667127925
+   ],
+   "GNN-PPO (proposed)|static": [
+    1262.736,
+    17.664571322282395
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    2197.514,
+    119.61559066442805
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    3335.404,
+    73.32292704195596
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    4987.894,
+    139.737675413612
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    1404.532,
+    32.35398769858204
+   ],
+   "MLP-PPO (no GNN)|static": [
+    1281.056,
+    36.38573113185991
+   ],
+   "MOR|arrival": [
+    2724.55,
+    0.0
+   ],
+   "MOR|breakdown": [
+    3706.56,
+    0.0
+   ],
+   "MOR|combined": [
+    5822.21,
+    0.0
+   ],
+   "MOR|noise": [
+    1646.9,
+    0.0
+   ],
+   "MOR|static": [
+    1539.64,
+    0.0
+   ],
+   "MWKR|arrival": [
+    2923.22,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    3877.54,
+    0.0
+   ],
+   "MWKR|combined": [
+    6095.76,
+    0.0
+   ],
+   "MWKR|noise": [
+    1798.62,
+    0.0
+   ],
+   "MWKR|static": [
+    1668.7,
+    0.0
+   ],
+   "Random|arrival": [
+    2420.942,
+    33.51805140517573
+   ],
+   "Random|breakdown": [
+    3567.386,
+    29.623065844034457
+   ],
+   "Random|combined": [
+    5381.836,
+    81.12006213015373
+   ],
+   "Random|noise": [
+    1640.1560000000002,
+    10.671156450919456
+   ],
+   "Random|static": [
+    1476.842,
+    8.172476368886054
+   ],
+   "SPT|arrival": [
+    1834.01,
+    0.0
+   ],
+   "SPT|breakdown": [
+    2982.14,
+    0.0
+   ],
+   "SPT|combined": [
+    4438.46,
+    0.0
+   ],
+   "SPT|noise": [
+    1335.29,
+    0.0
+   ],
+   "SPT|static": [
+    1209.4,
+    0.0
+   ]
+  },
+  "objective": {
+   "Ablation: disjunctive graph|arrival": [
+    1331.3262,
+    2.5768225976966046
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    1557.4788,
+    5.935741545923286
+   ],
+   "Ablation: disjunctive graph|combined": [
+    1890.5504,
+    7.82444271497973
+   ],
+   "Ablation: disjunctive graph|noise": [
+    1108.4782,
+    5.61948117711951
+   ],
+   "Ablation: disjunctive graph|static": [
+    1069.1034,
+    6.663384522898275
+   ],
+   "Ablation: static training|arrival": [
+    1339.7081999999998,
+    9.082180393495943
+   ],
+   "Ablation: static training|breakdown": [
+    1556.2812,
+    5.773918314282027
+   ],
+   "Ablation: static training|combined": [
+    1898.9900000000002,
+    12.670612060985857
+   ],
+   "Ablation: static training|noise": [
+    1097.157,
+    2.1692225565857313
+   ],
+   "Ablation: static training|static": [
+    1054.8162,
+    4.670522529653374
+   ],
+   "CR|arrival": [
+    1473.6760000000002,
+    0.0
+   ],
+   "CR|breakdown": [
+    1695.1470000000002,
+    0.0
+   ],
+   "CR|combined": [
+    2105.669,
+    0.0
+   ],
+   "CR|noise": [
+    1189.157,
+    0.0
+   ],
+   "CR|static": [
+    1148.869,
+    0.0
+   ],
+   "EDD|arrival": [
+    1520.1629999999998,
+    0.0
+   ],
+   "EDD|breakdown": [
+    1702.279,
+    0.0
+   ],
+   "EDD|combined": [
+    2135.605,
+    0.0
+   ],
+   "EDD|noise": [
+    1220.403,
+    0.0
+   ],
+   "EDD|static": [
+    1198.5710000000001,
+    0.0
+   ],
+   "FIFO|arrival": [
+    1448.108,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    1649.984,
+    0.0
+   ],
+   "FIFO|combined": [
+    2032.345,
+    0.0
+   ],
+   "FIFO|noise": [
+    1187.51,
+    0.0
+   ],
+   "FIFO|static": [
+    1133.72,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    1338.9926,
+    5.691060735926106
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    1581.0826000000002,
+    6.869846271933703
+   ],
+   "GNN-BC (no RL)|combined": [
+    1937.8762,
+    16.47685236020525
+   ],
+   "GNN-BC (no RL)|noise": [
+    1106.6714,
+    6.38354974132732
+   ],
+   "GNN-BC (no RL)|static": [
+    1065.4528,
+    5.970662877771605
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    1327.0772000000002,
+    5.917843669783852
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    1556.3165999999999,
+    8.580697599845792
+   ],
+   "GNN-PPO (proposed)|combined": [
+    1885.4124,
+    8.616515467403355
+   ],
+   "GNN-PPO (proposed)|noise": [
+    1107.3026,
+    8.027574403267828
+   ],
+   "GNN-PPO (proposed)|static": [
+    1062.6036,
+    5.231168206051059
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    1334.3494,
+    8.746790971550693
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    1563.7864000000002,
+    4.93505930055547
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    1897.7054,
+    15.322892621825638
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    1108.9912,
+    3.7893351923523877
+   ],
+   "MLP-PPO (no GNN)|static": [
+    1064.2076000000002,
+    1.9209128819392982
+   ],
+   "MOR|arrival": [
+    1396.275,
+    0.0
+   ],
+   "MOR|breakdown": [
+    1611.636,
+    0.0
+   ],
+   "MOR|combined": [
+    1994.5810000000001,
+    0.0
+   ],
+   "MOR|noise": [
+    1149.16,
+    0.0
+   ],
+   "MOR|static": [
+    1115.604,
+    0.0
+   ],
+   "MWKR|arrival": [
+    1418.672,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    1622.454,
+    0.0
+   ],
+   "MWKR|combined": [
+    2017.316,
+    0.0
+   ],
+   "MWKR|noise": [
+    1163.1019999999999,
+    0.0
+   ],
+   "MWKR|static": [
+    1113.46,
+    0.0
+   ],
+   "Random|arrival": [
+    1472.6582,
+    9.871621989318642
+   ],
+   "Random|breakdown": [
+    1673.4566,
+    8.778591760641424
+   ],
+   "Random|combined": [
+    2056.8516,
+    12.759788509219183
+   ],
+   "Random|noise": [
+    1212.0196,
+    4.466271912904513
+   ],
+   "Random|static": [
+    1163.6601999999998,
+    5.1949812992926425
+   ],
+   "SPT|arrival": [
+    1374.911,
+    0.0
+   ],
+   "SPT|breakdown": [
+    1584.0439999999999,
+    0.0
+   ],
+   "SPT|combined": [
+    1919.486,
+    0.0
+   ],
+   "SPT|noise": [
+    1152.4489999999998,
+    0.0
+   ],
+   "SPT|static": [
+    1120.93,
+    0.0
+   ]
+  },
+  "utilization": {
+   "Ablation: disjunctive graph|arrival": [
+    0.5787642614494372,
+    0.0030769173473281946
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    0.40486644078229306,
+    0.0011428420010488965
+   ],
+   "Ablation: disjunctive graph|combined": [
+    0.46219387049598526,
+    0.0015226425527170525
+   ],
+   "Ablation: disjunctive graph|noise": [
+    0.513147590550405,
+    0.0020961752365206915
+   ],
+   "Ablation: disjunctive graph|static": [
+    0.5275264549376141,
+    0.002933921902606965
+   ],
+   "Ablation: static training|arrival": [
+    0.5663581490257241,
+    0.004382680700821187
+   ],
+   "Ablation: static training|breakdown": [
+    0.40696259806906926,
+    0.0012261018291138462
+   ],
+   "Ablation: static training|combined": [
+    0.4580527685978046,
+    0.002435638011674655
+   ],
+   "Ablation: static training|noise": [
+    0.5181957563025377,
+    0.001984475472465575
+   ],
+   "Ablation: static training|static": [
+    0.5340988562053329,
+    0.0023243288180814217
+   ],
+   "CR|arrival": [
+    0.5118600477156434,
+    0.0
+   ],
+   "CR|breakdown": [
+    0.37231281810213696,
+    0.0
+   ],
+   "CR|combined": [
+    0.4087615192134155,
+    0.0
+   ],
+   "CR|noise": [
+    0.4803138966207176,
+    0.0
+   ],
+   "CR|static": [
+    0.4930506335341562,
+    0.0
+   ],
+   "EDD|arrival": [
+    0.4888751043454086,
+    0.0
+   ],
+   "EDD|breakdown": [
+    0.3668525199273741,
+    0.0
+   ],
+   "EDD|combined": [
+    0.4037263161070541,
+    0.0
+   ],
+   "EDD|noise": [
+    0.4626246286316147,
+    0.0
+   ],
+   "EDD|static": [
+    0.46591641292371977,
+    0.0
+   ],
+   "FIFO|arrival": [
+    0.5357042672702012,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    0.3896014393287133,
+    0.0
+   ],
+   "FIFO|combined": [
+    0.4361256911621754,
+    0.0
+   ],
+   "FIFO|noise": [
+    0.48686187646765283,
+    0.0
+   ],
+   "FIFO|static": [
+    0.5043203270679794,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    0.5640403673389656,
+    0.0032903538621002256
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    0.40366164451663555,
+    0.001988195874433711
+   ],
+   "GNN-BC (no RL)|combined": [
+    0.45066461066948715,
+    0.003943328250248402
+   ],
+   "GNN-BC (no RL)|noise": [
+    0.5145272886245916,
+    0.003405203496055425
+   ],
+   "GNN-BC (no RL)|static": [
+    0.5286041990543265,
+    0.00343822670522875
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    0.5798204060838722,
+    0.0018266726593352183
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    0.4061215600981999,
+    0.0009389171598695846
+   ],
+   "GNN-PPO (proposed)|combined": [
+    0.4634987574659206,
+    0.001462394135118916
+   ],
+   "GNN-PPO (proposed)|noise": [
+    0.5133819292972703,
+    0.0038113897277842214
+   ],
+   "GNN-PPO (proposed)|static": [
+    0.530006600989471,
+    0.0032060761482211146
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    0.5773859104253573,
+    0.0037190634933644278
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    0.4053445957218675,
+    0.0017876568828675903
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    0.4604620743180658,
+    0.0016984219207403343
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    0.5129292129891755,
+    0.0017943646602368883
+   ],
+   "MLP-PPO (no GNN)|static": [
+    0.530089708236026,
+    0.0024418146111764173
+   ],
+   "MOR|arrival": [
+    0.5727483971587303,
+    0.0
+   ],
+   "MOR|breakdown": [
+    0.40175708821578093,
+    0.0
+   ],
+   "MOR|combined": [
+    0.4557962621816158,
+    0.0
+   ],
+   "MOR|noise": [
+    0.504746492675049,
+    0.0
+   ],
+   "MOR|static": [
+    0.5157236645560856,
+    0.0
+   ],
+   "MWKR|arrival": [
+    0.5716473817344224,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    0.40334137924306107,
+    0.0
+   ],
+   "MWKR|combined": [
+    0.45713206609475593,
+    0.0
+   ],
+   "MWKR|noise": [
+    0.5053823466793872,
+    0.0
+   ],
+   "MWKR|static": [
+    0.5241736050236744,
+    0.0
+   ],
+   "Random|arrival": [
+    0.5239351597785105,
+    0.002883951798715278
+   ],
+   "Random|breakdown": [
+    0.3792302381283143,
+    0.002075787237613884
+   ],
+   "Random|combined": [
+    0.4245928835382745,
+    0.00276373065208764
+   ],
+   "Random|noise": [
+    0.47561425488834236,
+    0.0014409355178382865
+   ],
+   "Random|static": [
+    0.4898720544021593,
+    0.0026181230579285083
+   ],
+   "SPT|arrival": [
+    0.5420830699518361,
+    0.0
+   ],
+   "SPT|breakdown": [
+    0.3883363495723939,
+    0.0
+   ],
+   "SPT|combined": [
+    0.4376993231486642,
+    0.0
+   ],
+   "SPT|noise": [
+    0.48822571377364676,
+    0.0
+   ],
+   "SPT|static": [
+    0.49774243429003806,
+    0.0
+   ]
+  },
+  "recovery_time": {
+   "Ablation: disjunctive graph|arrival": [
+    NaN,
+    0.0
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    45.537192902634004,
+    1.2956340804872108
+   ],
+   "Ablation: disjunctive graph|combined": [
+    75.15055388024429,
+    1.1574973684014502
+   ],
+   "Ablation: disjunctive graph|noise": [
+    NaN,
+    0.0
+   ],
+   "Ablation: disjunctive graph|static": [
+    NaN,
+    0.0
+   ],
+   "Ablation: static training|arrival": [
+    NaN,
+    0.0
+   ],
+   "Ablation: static training|breakdown": [
+    48.50578716625652,
+    1.5640104142425166
+   ],
+   "Ablation: static training|combined": [
+    76.84326730536405,
+    3.517963639248732
+   ],
+   "Ablation: static training|noise": [
+    NaN,
+    0.0
+   ],
+   "Ablation: static training|static": [
+    NaN,
+    0.0
+   ],
+   "CR|arrival": [
+    NaN,
+    0.0
+   ],
+   "CR|breakdown": [
+    53.06940039149017,
+    0.0
+   ],
+   "CR|combined": [
+    83.08951044732702,
+    0.0
+   ],
+   "CR|noise": [
+    NaN,
+    0.0
+   ],
+   "CR|static": [
+    NaN,
+    0.0
+   ],
+   "EDD|arrival": [
+    NaN,
+    0.0
+   ],
+   "EDD|breakdown": [
+    51.31959962569251,
+    0.0
+   ],
+   "EDD|combined": [
+    79.96676143885355,
+    0.0
+   ],
+   "EDD|noise": [
+    NaN,
+    0.0
+   ],
+   "EDD|static": [
+    NaN,
+    0.0
+   ],
+   "FIFO|arrival": [
+    NaN,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    56.55016968115304,
+    0.0
+   ],
+   "FIFO|combined": [
+    84.44846305070918,
+    0.0
+   ],
+   "FIFO|noise": [
+    NaN,
+    0.0
+   ],
+   "FIFO|static": [
+    NaN,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    NaN,
+    0.0
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    53.195851680912824,
+    1.4758768808776044
+   ],
+   "GNN-BC (no RL)|combined": [
+    82.02653094602337,
+    1.2539904589285054
+   ],
+   "GNN-BC (no RL)|noise": [
+    NaN,
+    0.0
+   ],
+   "GNN-BC (no RL)|static": [
+    NaN,
+    0.0
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    NaN,
+    0.0
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    48.02015622603231,
+    0.9278750254912286
+   ],
+   "GNN-PPO (proposed)|combined": [
+    76.0098445913134,
+    2.7132560918863216
+   ],
+   "GNN-PPO (proposed)|noise": [
+    NaN,
+    0.0
+   ],
+   "GNN-PPO (proposed)|static": [
+    NaN,
+    0.0
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    NaN,
+    0.0
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    49.80159030677785,
+    0.797102418105205
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    78.7692603658897,
+    3.2439617031198607
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    NaN,
+    0.0
+   ],
+   "MLP-PPO (no GNN)|static": [
+    NaN,
+    0.0
+   ],
+   "MOR|arrival": [
+    NaN,
+    0.0
+   ],
+   "MOR|breakdown": [
+    56.65936398306716,
+    0.0
+   ],
+   "MOR|combined": [
+    84.19836262443266,
+    0.0
+   ],
+   "MOR|noise": [
+    NaN,
+    0.0
+   ],
+   "MOR|static": [
+    NaN,
+    0.0
+   ],
+   "MWKR|arrival": [
+    NaN,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    58.799060772775555,
+    0.0
+   ],
+   "MWKR|combined": [
+    95.10815205296939,
+    0.0
+   ],
+   "MWKR|noise": [
+    NaN,
+    0.0
+   ],
+   "MWKR|static": [
+    NaN,
+    0.0
+   ],
+   "Random|arrival": [
+    NaN,
+    0.0
+   ],
+   "Random|breakdown": [
+    52.80645968566178,
+    1.9056164193644392
+   ],
+   "Random|combined": [
+    83.97348601144299,
+    1.9530632423399579
+   ],
+   "Random|noise": [
+    NaN,
+    0.0
+   ],
+   "Random|static": [
+    NaN,
+    0.0
+   ],
+   "SPT|arrival": [
+    NaN,
+    0.0
+   ],
+   "SPT|breakdown": [
+    41.53922667953822,
+    0.0
+   ],
+   "SPT|combined": [
+    68.1693326515246,
+    0.0
+   ],
+   "SPT|noise": [
+    NaN,
+    0.0
+   ],
+   "SPT|static": [
+    NaN,
+    0.0
+   ]
+  },
+  "disruption_cost_pct": {
+   "Ablation: disjunctive graph|arrival": [
+    18.624979848782342,
+    0.5745960866232362
+   ],
+   "Ablation: disjunctive graph|breakdown": [
+    31.234160055933927,
+    0.7787950942251836
+   ],
+   "Ablation: disjunctive graph|combined": [
+    48.57785477745564,
+    0.9344201216490993
+   ],
+   "Ablation: disjunctive graph|noise": [
+    3.2183390524252404,
+    0.8277723988542154
+   ],
+   "Ablation: disjunctive graph|static": [
+    0.0,
+    0.0
+   ],
+   "Ablation: static training|arrival": [
+    22.883101909183395,
+    1.0499184319679695
+   ],
+   "Ablation: static training|breakdown": [
+    32.16718648318735,
+    0.33122215393089705
+   ],
+   "Ablation: static training|combined": [
+    51.85280494672229,
+    0.6611020190573612
+   ],
+   "Ablation: static training|noise": [
+    3.4849287325186324,
+    0.2970399371766294
+   ],
+   "Ablation: static training|static": [
+    0.0,
+    0.0
+   ],
+   "CR|arrival": [
+    25.665766601660952,
+    0.0
+   ],
+   "CR|breakdown": [
+    33.71203429263571,
+    0.0
+   ],
+   "CR|combined": [
+    57.28208178202035,
+    0.0
+   ],
+   "CR|noise": [
+    3.2529103591385318,
+    0.0
+   ],
+   "CR|static": [
+    0.0,
+    0.0
+   ],
+   "EDD|arrival": [
+    24.390262365564965,
+    0.0
+   ],
+   "EDD|breakdown": [
+    28.163746746704838,
+    0.0
+   ],
+   "EDD|combined": [
+    50.75743518554156,
+    0.0
+   ],
+   "EDD|noise": [
+    1.1723130070826173,
+    0.0
+   ],
+   "EDD|static": [
+    0.0,
+    0.0
+   ],
+   "FIFO|arrival": [
+    22.596957588795934,
+    0.0
+   ],
+   "FIFO|breakdown": [
+    30.49622881844639,
+    0.0
+   ],
+   "FIFO|combined": [
+    50.64302753784646,
+    0.0
+   ],
+   "FIFO|noise": [
+    4.05799206234624,
+    0.0
+   ],
+   "FIFO|static": [
+    0.0,
+    0.0
+   ],
+   "GNN-BC (no RL)|arrival": [
+    22.072256714979744,
+    0.8711848963603269
+   ],
+   "GNN-BC (no RL)|breakdown": [
+    31.873864520188846,
+    0.42788717803481535
+   ],
+   "GNN-BC (no RL)|combined": [
+    52.686377224484104,
+    1.1999485357219914
+   ],
+   "GNN-BC (no RL)|noise": [
+    3.1214636339007447,
+    0.6167837282172127
+   ],
+   "GNN-BC (no RL)|static": [
+    0.0,
+    0.0
+   ],
+   "GNN-PPO (proposed)|arrival": [
+    18.963952133437704,
+    0.9357228395629742
+   ],
+   "GNN-PPO (proposed)|breakdown": [
+    31.392408233196456,
+    0.7609669850618304
+   ],
+   "GNN-PPO (proposed)|combined": [
+    48.80383562047497,
+    1.3011587902849775
+   ],
+   "GNN-PPO (proposed)|noise": [
+    3.689807300185734,
+    0.8977073816590356
+   ],
+   "GNN-PPO (proposed)|static": [
+    0.0,
+    0.0
+   ],
+   "MLP-PPO (no GNN)|arrival": [
+    19.495418235363974,
+    0.5686233948512799
+   ],
+   "MLP-PPO (no GNN)|breakdown": [
+    31.74172852531903,
+    0.23974810876251232
+   ],
+   "MLP-PPO (no GNN)|combined": [
+    49.94898363212853,
+    0.9237307486958007
+   ],
+   "MLP-PPO (no GNN)|noise": [
+    3.688841956788224,
+    0.523796850940262
+   ],
+   "MLP-PPO (no GNN)|static": [
+    0.0,
+    0.0
+   ],
+   "MOR|arrival": [
+    17.134804630455328,
+    0.0
+   ],
+   "MOR|breakdown": [
+    29.3210713192143,
+    0.0
+   ],
+   "MOR|combined": [
+    47.1300218940436,
+    0.0
+   ],
+   "MOR|noise": [
+    2.52399100376685,
+    0.0
+   ],
+   "MOR|static": [
+    0.0,
+    0.0
+   ],
+   "MWKR|arrival": [
+    19.274814402144195,
+    0.0
+   ],
+   "MWKR|breakdown": [
+    30.800718875068522,
+    0.0
+   ],
+   "MWKR|combined": [
+    49.123667419226166,
+    0.0
+   ],
+   "MWKR|noise": [
+    4.010091179365015,
+    0.0
+   ],
+   "MWKR|static": [
+    0.0,
+    0.0
+   ],
+   "Random|arrival": [
+    21.98153058187483,
+    1.265428740145839
+   ],
+   "Random|breakdown": [
+    30.26747949490208,
+    0.9783948940591761
+   ],
+   "Random|combined": [
+    50.42864930611521,
+    1.6332047009638222
+   ],
+   "Random|noise": [
+    3.709712105688729,
+    0.9015043449545297
+   ],
+   "Random|static": [
+    0.0,
+    0.0
+   ],
+   "SPT|arrival": [
+    19.84051555402507,
+    0.0
+   ],
+   "SPT|breakdown": [
+    29.338346526893506,
+    0.0
+   ],
+   "SPT|combined": [
+    48.43814542614618,
+    0.0
+   ],
+   "SPT|noise": [
+    2.4565341551714526,
+    0.0
+   ],
+   "SPT|static": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "wilcoxon": [
+  {
+   "scenario": "static",
+   "other": "FIFO",
+   "mean_diff": -71.11640000000001,
+   "pct_diff": -6.272836326429806,
+   "win_rate": 0.85,
+   "p_value": 1.1281372528141457e-12
+  },
+  {
+   "scenario": "static",
+   "other": "SPT",
+   "mean_diff": -58.32639999999998,
+   "pct_diff": -5.203393610662573,
+   "win_rate": 0.73,
+   "p_value": 1.0407851434822438e-09
+  },
+  {
+   "scenario": "static",
+   "other": "MWKR",
+   "mean_diff": -50.856399999999994,
+   "pct_diff": -4.567420473119824,
+   "win_rate": 0.81,
+   "p_value": 4.172445151568837e-10
+  },
+  {
+   "scenario": "static",
+   "other": "MOR",
+   "mean_diff": -53.00039999999999,
+   "pct_diff": -4.750825561758472,
+   "win_rate": 0.78,
+   "p_value": 2.3982552911437016e-10
+  },
+  {
+   "scenario": "static",
+   "other": "EDD",
+   "mean_diff": -135.96740000000003,
+   "pct_diff": -11.344125629603925,
+   "win_rate": 0.89,
+   "p_value": 2.0175487407088173e-16
+  },
+  {
+   "scenario": "static",
+   "other": "CR",
+   "mean_diff": -86.26540000000001,
+   "pct_diff": -7.508723797056064,
+   "win_rate": 0.86,
+   "p_value": 1.3054478382037663e-14
+  },
+  {
+   "scenario": "static",
+   "other": "Random",
+   "mean_diff": -101.05660000000002,
+   "pct_diff": -8.684373668533137,
+   "win_rate": 0.97,
+   "p_value": 7.117077537219981e-18
+  },
+  {
+   "scenario": "static",
+   "other": "MLP-PPO (no GNN)",
+   "mean_diff": -1.6039999999999919,
+   "pct_diff": -0.15072247181846773,
+   "win_rate": 0.49,
+   "p_value": 0.6253783479405848
+  },
+  {
+   "scenario": "static",
+   "other": "GNN-BC (no RL)",
+   "mean_diff": -2.849199999999996,
+   "pct_diff": -0.2674168203415484,
+   "win_rate": 0.47,
+   "p_value": 0.459761040385931
+  },
+  {
+   "scenario": "static",
+   "other": "Ablation: disjunctive graph",
+   "mean_diff": -6.499799999999993,
+   "pct_diff": -0.6079673865034938,
+   "win_rate": 0.48,
+   "p_value": 0.18501326281544672
+  },
+  {
+   "scenario": "static",
+   "other": "Ablation: static training",
+   "mean_diff": 7.7874000000000105,
+   "pct_diff": 0.7382708001640483,
+   "win_rate": 0.4,
+   "p_value": 0.02076252434280701
+  },
+  {
+   "scenario": "breakdown",
+   "other": "FIFO",
+   "mean_diff": -93.66740000000003,
+   "pct_diff": -5.676867169621041,
+   "win_rate": 0.83,
+   "p_value": 3.7734621019025376e-12
+  },
+  {
+   "scenario": "breakdown",
+   "other": "SPT",
+   "mean_diff": -27.727400000000024,
+   "pct_diff": -1.7504185489797013,
+   "win_rate": 0.67,
+   "p_value": 0.0010760569679083463
+  },
+  {
+   "scenario": "breakdown",
+   "other": "MWKR",
+   "mean_diff": -66.13740000000001,
+   "pct_diff": -4.076380593841183,
+   "win_rate": 0.77,
+   "p_value": 8.032145337611547e-10
+  },
+  {
+   "scenario": "breakdown",
+   "other": "MOR",
+   "mean_diff": -55.319400000000016,
+   "pct_diff": -3.4324996463221225,
+   "win_rate": 0.75,
+   "p_value": 7.06232543184174e-08
+  },
+  {
+   "scenario": "breakdown",
+   "other": "EDD",
+   "mean_diff": -145.9624,
+   "pct_diff": -8.57452861722432,
+   "win_rate": 0.88,
+   "p_value": 5.790211239472268e-15
+  },
+  {
+   "scenario": "breakdown",
+   "other": "CR",
+   "mean_diff": -138.8304,
+   "pct_diff": -8.18987379855552,
+   "win_rate": 0.9,
+   "p_value": 1.0240740550959064e-14
+  },
+  {
+   "scenario": "breakdown",
+   "other": "Random",
+   "mean_diff": -117.14,
+   "pct_diff": -6.999882757640682,
+   "win_rate": 0.94,
+   "p_value": 7.343095847008848e-17
+  },
+  {
+   "scenario": "breakdown",
+   "other": "MLP-PPO (no GNN)",
+   "mean_diff": -7.469800000000007,
+   "pct_diff": -0.47767393296168875,
+   "win_rate": 0.57,
+   "p_value": 0.11295094131626206
+  },
+  {
+   "scenario": "breakdown",
+   "other": "GNN-BC (no RL)",
+   "mean_diff": -24.766000000000012,
+   "pct_diff": -1.566395076386269,
+   "win_rate": 0.7,
+   "p_value": 2.898966172384265e-06
+  },
+  {
+   "scenario": "breakdown",
+   "other": "Ablation: disjunctive graph",
+   "mean_diff": -1.1622000000000299,
+   "pct_diff": -0.07462059836705512,
+   "win_rate": 0.46,
+   "p_value": 0.7951771829469954
+  },
+  {
+   "scenario": "breakdown",
+   "other": "Ablation: static training",
+   "mean_diff": 0.03539999999997008,
+   "pct_diff": 0.00227465319249311,
+   "win_rate": 0.49,
+   "p_value": 0.9193770878135973
+  },
+  {
+   "scenario": "noise",
+   "other": "FIFO",
+   "mean_diff": -80.2074,
+   "pct_diff": -6.754250490522187,
+   "win_rate": 0.86,
+   "p_value": 5.877654132278269e-13
+  },
+  {
+   "scenario": "noise",
+   "other": "SPT",
+   "mean_diff": -45.14639999999999,
+   "pct_diff": -3.9174314872068083,
+   "win_rate": 0.69,
+   "p_value": 1.1836623737744073e-06
+  },
+  {
+   "scenario": "noise",
+   "other": "MWKR",
+   "mean_diff": -55.799399999999984,
+   "pct_diff": -4.79746402293178,
+   "win_rate": 0.74,
+   "p_value": 3.9466942854531636e-09
+  },
+  {
+   "scenario": "noise",
+   "other": "MOR",
+   "mean_diff": -41.8574,
+   "pct_diff": -3.64243447387657,
+   "win_rate": 0.7,
+   "p_value": 4.0913797195420455e-07
+  },
+  {
+   "scenario": "noise",
+   "other": "EDD",
+   "mean_diff": -113.10040000000001,
+   "pct_diff": -9.267463288766088,
+   "win_rate": 0.89,
+   "p_value": 6.63525871478931e-15
+  },
+  {
+   "scenario": "noise",
+   "other": "CR",
+   "mean_diff": -81.8544,
+   "pct_diff": -6.8833972301386614,
+   "win_rate": 0.79,
+   "p_value": 4.89558604600016e-11
+  },
+  {
+   "scenario": "noise",
+   "other": "Random",
+   "mean_diff": -104.71700000000001,
+   "pct_diff": -8.63987678087054,
+   "win_rate": 0.91,
+   "p_value": 4.4713463414559033e-17
+  },
+  {
+   "scenario": "noise",
+   "other": "MLP-PPO (no GNN)",
+   "mean_diff": -1.6886000000000103,
+   "pct_diff": -0.15226450850106024,
+   "win_rate": 0.5,
+   "p_value": 0.5247173940604668
+  },
+  {
+   "scenario": "noise",
+   "other": "GNN-BC (no RL)",
+   "mean_diff": 0.6312000000000012,
+   "pct_diff": 0.057035900629581755,
+   "win_rate": 0.5,
+   "p_value": 0.8124671821144986
+  },
+  {
+   "scenario": "noise",
+   "other": "Ablation: disjunctive graph",
+   "mean_diff": -1.1756000000000062,
+   "pct_diff": -0.10605531078554419,
+   "win_rate": 0.52,
+   "p_value": 0.6152440449965964
+  },
+  {
+   "scenario": "noise",
+   "other": "Ablation: static training",
+   "mean_diff": 10.145599999999993,
+   "pct_diff": 0.9247172464834106,
+   "win_rate": 0.4,
+   "p_value": 0.013868392579150636
+  },
+  {
+   "scenario": "arrival",
+   "other": "FIFO",
+   "mean_diff": -121.0308,
+   "pct_diff": -8.357857286887443,
+   "win_rate": 0.91,
+   "p_value": 7.132581379887996e-17
+  },
+  {
+   "scenario": "arrival",
+   "other": "SPT",
+   "mean_diff": -47.83380000000001,
+   "pct_diff": -3.4790470074062987,
+   "win_rate": 0.72,
+   "p_value": 4.318872498488672e-07
+  },
+  {
+   "scenario": "arrival",
+   "other": "MWKR",
+   "mean_diff": -91.59479999999999,
+   "pct_diff": -6.456376103849233,
+   "win_rate": 0.84,
+   "p_value": 1.9010539917799166e-14
+  },
+  {
+   "scenario": "arrival",
+   "other": "MOR",
+   "mean_diff": -69.1978,
+   "pct_diff": -4.955886197203273,
+   "win_rate": 0.82,
+   "p_value": 9.521106397643388e-11
+  },
+  {
+   "scenario": "arrival",
+   "other": "EDD",
+   "mean_diff": -193.0858,
+   "pct_diff": -12.70165107294415,
+   "win_rate": 0.98,
+   "p_value": 7.55704804907942e-18
+  },
+  {
+   "scenario": "arrival",
+   "other": "CR",
+   "mean_diff": -146.5988,
+   "pct_diff": -9.947831137916342,
+   "win_rate": 0.92,
+   "p_value": 9.815280721067439e-17
+  },
+  {
+   "scenario": "arrival",
+   "other": "Random",
+   "mean_diff": -145.58100000000002,
+   "pct_diff": -9.885593276158717,
+   "win_rate": 1.0,
+   "p_value": 3.8965598450959084e-18
+  },
+  {
+   "scenario": "arrival",
+   "other": "MLP-PPO (no GNN)",
+   "mean_diff": -7.272200000000009,
+   "pct_diff": -0.5449996829915769,
+   "win_rate": 0.6,
+   "p_value": 0.0550368421510019
+  },
+  {
+   "scenario": "arrival",
+   "other": "GNN-BC (no RL)",
+   "mean_diff": -11.915399999999991,
+   "pct_diff": -0.8898779575032747,
+   "win_rate": 0.61,
+   "p_value": 0.017023445473306247
+  },
+  {
+   "scenario": "arrival",
+   "other": "Ablation: disjunctive graph",
+   "mean_diff": -4.2490000000000006,
+   "pct_diff": -0.3191554406425714,
+   "win_rate": 0.53,
+   "p_value": 0.23963200276016683
+  },
+  {
+   "scenario": "arrival",
+   "other": "Ablation: static training",
+   "mean_diff": -12.631000000000004,
+   "pct_diff": -0.9428172493084692,
+   "win_rate": 0.64,
+   "p_value": 0.0020411585418374637
+  },
+  {
+   "scenario": "combined",
+   "other": "FIFO",
+   "mean_diff": -146.93259999999998,
+   "pct_diff": -7.2297075545736575,
+   "win_rate": 0.92,
+   "p_value": 2.536781950250505e-16
+  },
+  {
+   "scenario": "combined",
+   "other": "SPT",
+   "mean_diff": -34.0736,
+   "pct_diff": -1.7751418869426507,
+   "win_rate": 0.59,
+   "p_value": 0.0054666602746094375
+  },
+  {
+   "scenario": "combined",
+   "other": "MWKR",
+   "mean_diff": -131.90359999999998,
+   "pct_diff": -6.538569069000592,
+   "win_rate": 0.9,
+   "p_value": 1.3051821803023527e-15
+  },
+  {
+   "scenario": "combined",
+   "other": "MOR",
+   "mean_diff": -109.16860000000001,
+   "pct_diff": -5.473259797421112,
+   "win_rate": 0.85,
+   "p_value": 6.26479522754658e-14
+  },
+  {
+   "scenario": "combined",
+   "other": "EDD",
+   "mean_diff": -250.19260000000003,
+   "pct_diff": -11.715303157653219,
+   "win_rate": 0.95,
+   "p_value": 1.960659347540535e-17
+  },
+  {
+   "scenario": "combined",
+   "other": "CR",
+   "mean_diff": -220.25660000000005,
+   "pct_diff": -10.460172040334927,
+   "win_rate": 0.95,
+   "p_value": 8.777880718979924e-18
+  },
+  {
+   "scenario": "combined",
+   "other": "Random",
+   "mean_diff": -171.43919999999997,
+   "pct_diff": -8.33503010134518,
+   "win_rate": 0.96,
+   "p_value": 1.7415252083634357e-17
+  },
+  {
+   "scenario": "combined",
+   "other": "MLP-PPO (no GNN)",
+   "mean_diff": -12.292999999999981,
+   "pct_diff": -0.6477823164754646,
+   "win_rate": 0.62,
+   "p_value": 0.008530490516653232
+  },
+  {
+   "scenario": "combined",
+   "other": "GNN-BC (no RL)",
+   "mean_diff": -52.463799999999985,
+   "pct_diff": -2.707283365160271,
+   "win_rate": 0.75,
+   "p_value": 3.137486285678737e-09
+  },
+  {
+   "scenario": "combined",
+   "other": "Ablation: disjunctive graph",
+   "mean_diff": -5.137999999999993,
+   "pct_diff": -0.2717727070381193,
+   "win_rate": 0.54,
+   "p_value": 0.3479039590114893
+  },
+  {
+   "scenario": "combined",
+   "other": "Ablation: static training",
+   "mean_diff": -13.577599999999967,
+   "pct_diff": -0.7149906002664557,
+   "win_rate": 0.59,
+   "p_value": 0.030038452173902924
+  }
+ ],
+ "size": {
+  "Ablation: disjunctive graph|combined|15x10": [
+   -10.392623394440161,
+   0.4470932524074168
+  ],
+  "Ablation: disjunctive graph|combined|20x15": [
+   -9.627580544661836,
+   0.6056132380260583
+  ],
+  "Ablation: disjunctive graph|combined|30x20": [
+   -12.528614328336385,
+   0.9755228062918572
+  ],
+  "Ablation: disjunctive graph|combined|50x20": [
+   -21.422495005907212,
+   2.420880969763686
+  ],
+  "Ablation: disjunctive graph|static|15x10": [
+   -8.064649946381559,
+   0.8571302034749905
+  ],
+  "Ablation: disjunctive graph|static|20x15": [
+   -7.678931488139267,
+   0.9523666867436418
+  ],
+  "Ablation: disjunctive graph|static|30x20": [
+   -11.966337436764912,
+   0.7804270769976035
+  ],
+  "Ablation: disjunctive graph|static|50x20": [
+   -18.501970008326932,
+   2.944491082597214
+  ],
+  "Ablation: static training|combined|15x10": [
+   -10.345189385376022,
+   1.29655476638274
+  ],
+  "Ablation: static training|combined|20x15": [
+   -8.557923666384486,
+   0.7849113038207366
+  ],
+  "Ablation: static training|combined|30x20": [
+   -13.40617243591085,
+   0.5994526023783117
+  ],
+  "Ablation: static training|combined|50x20": [
+   -25.26013779799364,
+   1.8767959818278057
+  ],
+  "Ablation: static training|static|15x10": [
+   -9.429950077544298,
+   0.6266346729662853
+  ],
+  "Ablation: static training|static|20x15": [
+   -8.902880017667815,
+   0.6532791909634224
+  ],
+  "Ablation: static training|static|30x20": [
+   -14.23404045674403,
+   0.6102903824509088
+  ],
+  "Ablation: static training|static|50x20": [
+   -22.88696189856158,
+   1.5625864489332335
+  ],
+  "CR|combined|15x10": [
+   2.2256887632107634,
+   0.0
+  ],
+  "CR|combined|20x15": [
+   1.9385024514272708,
+   0.0
+  ],
+  "CR|combined|30x20": [
+   -1.818751056065717,
+   0.0
+  ],
+  "CR|combined|50x20": [
+   -20.245807097588237,
+   0.0
+  ],
+  "CR|static|15x10": [
+   3.3402892054034887,
+   0.0
+  ],
+  "CR|static|20x15": [
+   3.12211967801948,
+   0.0
+  ],
+  "CR|static|30x20": [
+   -2.611883878886782,
+   0.0
+  ],
+  "CR|static|50x20": [
+   -22.235610745555313,
+   0.0
+  ],
+  "EDD|combined|15x10": [
+   -0.18935147321368556,
+   0.0
+  ],
+  "EDD|combined|20x15": [
+   -0.14296091302560396,
+   0.0
+  ],
+  "EDD|combined|30x20": [
+   -1.5713805310404736,
+   0.0
+  ],
+  "EDD|combined|50x20": [
+   -16.488602618158076,
+   0.0
+  ],
+  "EDD|static|15x10": [
+   9.633336162029009,
+   0.0
+  ],
+  "EDD|static|20x15": [
+   8.189980276853104,
+   0.0
+  ],
+  "EDD|static|30x20": [
+   1.1473885370344339,
+   0.0
+  ],
+  "EDD|static|50x20": [
+   -13.421429879430994,
+   0.0
+  ],
+  "FIFO|combined|15x10": [
+   -0.2910101627243132,
+   0.0
+  ],
+  "FIFO|combined|20x15": [
+   1.0966973327635292,
+   0.0
+  ],
+  "FIFO|combined|30x20": [
+   -0.3295634076766904,
+   0.0
+  ],
+  "FIFO|combined|50x20": [
+   -0.011913424706759794,
+   0.0
+  ],
+  "FIFO|static|15x10": [
+   1.6604381183201573,
+   0.0
+  ],
+  "FIFO|static|20x15": [
+   4.695290435363571,
+   0.0
+  ],
+  "FIFO|static|30x20": [
+   0.558399877290931,
+   0.0
+  ],
+  "FIFO|static|50x20": [
+   -0.4589734364447654,
+   0.0
+  ],
+  "GNN-BC (no RL)|combined|15x10": [
+   -9.570926908762484,
+   0.5686462942421963
+  ],
+  "GNN-BC (no RL)|combined|20x15": [
+   -7.490858866806019,
+   1.2352075578956698
+  ],
+  "GNN-BC (no RL)|combined|30x20": [
+   -12.314079163476345,
+   1.1266865232331804
+  ],
+  "GNN-BC (no RL)|combined|50x20": [
+   -31.459895485828543,
+   2.598839010684663
+  ],
+  "GNN-BC (no RL)|static|15x10": [
+   -8.422192584152073,
+   0.7305226039657745
+  ],
+  "GNN-BC (no RL)|static|20x15": [
+   -7.989853677047229,
+   0.57292154733186
+  ],
+  "GNN-BC (no RL)|static|30x20": [
+   -13.98163014082609,
+   0.7048509903542637
+  ],
+  "GNN-BC (no RL)|static|50x20": [
+   -28.86570503134928,
+   0.6802265979270157
+  ],
+  "GNN-PPO (proposed)|combined|15x10": [
+   -10.846231437717258,
+   0.592950504245478
+  ],
+  "GNN-PPO (proposed)|combined|20x15": [
+   -9.915871813004802,
+   0.8013413997197991
+  ],
+  "GNN-PPO (proposed)|combined|30x20": [
+   -13.578917407447586,
+   0.5786336088343688
+  ],
+  "GNN-PPO (proposed)|combined|50x20": [
+   -23.763388851283736,
+   3.263557135481807
+  ],
+  "GNN-PPO (proposed)|static|15x10": [
+   -8.137176248635324,
+   1.5649125687783905
+  ],
+  "GNN-PPO (proposed)|static|20x15": [
+   -7.60791286951482,
+   0.8540639196339256
+  ],
+  "GNN-PPO (proposed)|static|30x20": [
+   -12.905613758707663,
+   0.9934257068629594
+  ],
+  "GNN-PPO (proposed)|static|50x20": [
+   -20.094173384548327,
+   2.158252837478403
+  ],
+  "MLP-PPO (no GNN)|combined|15x10": [
+   -9.996401128392396,
+   1.1298310397800098
+  ],
+  "MLP-PPO (no GNN)|combined|20x15": [
+   -8.583450925623088,
+   1.033171988217203
+  ],
+  "MLP-PPO (no GNN)|combined|30x20": [
+   -12.030237395420858,
+   1.638594125996688
+  ],
+  "MLP-PPO (no GNN)|combined|50x20": [
+   -24.092613391719258,
+   2.806104569159626
+  ],
+  "MLP-PPO (no GNN)|static|15x10": [
+   -7.726093586277275,
+   0.284227495029047
+  ],
+  "MLP-PPO (no GNN)|static|20x15": [
+   -8.029300246417552,
+   0.3743395736470719
+  ],
+  "MLP-PPO (no GNN)|static|30x20": [
+   -13.201605320425026,
+   1.0815720963267106
+  ],
+  "MLP-PPO (no GNN)|static|50x20": [
+   -22.20757082488159,
+   2.8615211916277437
+  ],
+  "MOR|combined|15x10": [
+   -3.647354172569361,
+   0.0
+  ],
+  "MOR|combined|20x15": [
+   -1.2528932382805331,
+   0.0
+  ],
+  "MOR|combined|30x20": [
+   -1.3326987854327992,
+   0.0
+  ],
+  "MOR|combined|50x20": [
+   -2.7243562448733014,
+   0.0
+  ],
+  "MOR|static|15x10": [
+   -2.206408216747306,
+   0.0
+  ],
+  "MOR|static|20x15": [
+   0.12078690150614325,
+   0.0
+  ],
+  "MOR|static|30x20": [
+   -1.8934158161529193,
+   0.0
+  ],
+  "MOR|static|50x20": [
+   -2.600075194182603,
+   0.0
+  ],
+  "MWKR|combined|15x10": [
+   0.0,
+   0.0
+  ],
+  "MWKR|combined|20x15": [
+   0.0,
+   0.0
+  ],
+  "MWKR|combined|30x20": [
+   0.0,
+   0.0
+  ],
+  "MWKR|combined|50x20": [
+   0.0,
+   0.0
+  ],
+  "MWKR|static|15x10": [
+   0.0,
+   0.0
+  ],
+  "MWKR|static|20x15": [
+   0.0,
+   0.0
+  ],
+  "MWKR|static|30x20": [
+   0.0,
+   0.0
+  ],
+  "MWKR|static|50x20": [
+   0.0,
+   0.0
+  ],
+  "Random|combined|15x10": [
+   1.8886806228777153,
+   1.6772155084492384
+  ],
+  "Random|combined|20x15": [
+   0.94913188726294,
+   0.6786204810181359
+  ],
+  "Random|combined|30x20": [
+   -0.11168188738862653,
+   1.1559621036394812
+  ],
+  "Random|combined|50x20": [
+   -1.8815466861160732,
+   0.34050718463729485
+  ],
+  "Random|static|15x10": [
+   7.179598755293789,
+   0.6798758455109944
+  ],
+  "Random|static|20x15": [
+   7.365848140586609,
+   1.184591959711997
+  ],
+  "Random|static|30x20": [
+   3.955390582182198,
+   0.8033366206539807
+  ],
+  "Random|static|50x20": [
+   0.8770956640842593,
+   0.6975369226043623
+  ],
+  "SPT|combined|15x10": [
+   -7.553479383317333,
+   0.0
+  ],
+  "SPT|combined|20x15": [
+   -8.671188298078944,
+   0.0
+  ],
+  "SPT|combined|30x20": [
+   -12.393471919593999,
+   0.0
+  ],
+  "SPT|combined|50x20": [
+   -17.591852059324573,
+   0.0
+  ],
+  "SPT|static|15x10": [
+   1.3250878179077117,
+   0.0
+  ],
+  "SPT|static|20x15": [
+   -2.7504368057161197,
+   0.0
+  ],
+  "SPT|static|30x20": [
+   -5.8144702054666055,
+   0.0
+  ],
+  "SPT|static|50x20": [
+   -9.559241634716011,
+   0.0
+  ]
+ },
+ "robust": {
+  "Ablation: disjunctive graph|breakdown_rate|0.0": [
+   1086.6776000000002,
+   8.411454856325381
+  ],
+  "Ablation: disjunctive graph|breakdown_rate|0.5": [
+   1414.094,
+   8.755749539588207
+  ],
+  "Ablation: disjunctive graph|breakdown_rate|1.0": [
+   1606.1936,
+   11.610350933542094
+  ],
+  "Ablation: disjunctive graph|breakdown_rate|2.0": [
+   1927.6968000000002,
+   3.71968993331432
+  ],
+  "Ablation: disjunctive graph|breakdown_rate|3.0": [
+   2123.5668,
+   13.306127881544011
+  ],
+  "Ablation: disjunctive graph|breakdown_rate|4.0": [
+   2243.5436,
+   8.077496072422333
+  ],
+  "Ablation: disjunctive graph|n_new_jobs|0.0": [
+   1086.6776000000002,
+   8.411454856325381
+  ],
+  "Ablation: disjunctive graph|n_new_jobs|2.0": [
+   1278.5324,
+   9.017007641119097
+  ],
+  "Ablation: disjunctive graph|n_new_jobs|4.0": [
+   1444.6052,
+   8.625790004399596
+  ],
+  "Ablation: disjunctive graph|n_new_jobs|6.0": [
+   1625.58,
+   7.025795328644234
+  ],
+  "Ablation: disjunctive graph|n_new_jobs|8.0": [
+   1832.3872,
+   13.131783930601369
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.0": [
+   1086.6776000000002,
+   8.411454856325381
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.1": [
+   1097.6092,
+   16.13233006109152
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.2": [
+   1107.6188,
+   8.65735128084796
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.3": [
+   1139.5031999999999,
+   10.250800905295138
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.5": [
+   1211.4828,
+   9.312841950768806
+  ],
+  "Ablation: disjunctive graph|proc_noise_cv|0.7": [
+   1306.0459999999998,
+   13.43303562118401
+  ],
+  "Ablation: static training|breakdown_rate|0.0": [
+   1073.0432,
+   8.238519600025203
+  ],
+  "Ablation: static training|breakdown_rate|0.5": [
+   1391.9828000000002,
+   6.774043342052036
+  ],
+  "Ablation: static training|breakdown_rate|1.0": [
+   1604.9335999999998,
+   7.43431844892315
+  ],
+  "Ablation: static training|breakdown_rate|2.0": [
+   1921.7004000000002,
+   6.190109756700558
+  ],
+  "Ablation: static training|breakdown_rate|3.0": [
+   2106.2152,
+   10.369938341186225
+  ],
+  "Ablation: static training|breakdown_rate|4.0": [
+   2230.5628,
+   10.373503708969194
+  ],
+  "Ablation: static training|n_new_jobs|0.0": [
+   1073.0432,
+   8.238519600025203
+  ],
+  "Ablation: static training|n_new_jobs|2.0": [
+   1284.312,
+   3.879064577962008
+  ],
+  "Ablation: static training|n_new_jobs|4.0": [
+   1446.384,
+   7.9258244996971
+  ],
+  "Ablation: static training|n_new_jobs|6.0": [
+   1616.3968,
+   8.005184145289903
+  ],
+  "Ablation: static training|n_new_jobs|8.0": [
+   1822.4455999999998,
+   12.903915250806536
+  ],
+  "Ablation: static training|proc_noise_cv|0.0": [
+   1073.0432,
+   8.238519600025203
+  ],
+  "Ablation: static training|proc_noise_cv|0.1": [
+   1075.0008,
+   6.845810485253036
+  ],
+  "Ablation: static training|proc_noise_cv|0.2": [
+   1097.9648000000002,
+   5.584349666702452
+  ],
+  "Ablation: static training|proc_noise_cv|0.3": [
+   1126.9572,
+   6.233711671227672
+  ],
+  "Ablation: static training|proc_noise_cv|0.5": [
+   1209.0672,
+   12.852539717892338
+  ],
+  "Ablation: static training|proc_noise_cv|0.7": [
+   1314.4692,
+   13.785831973442757
+  ],
+  "CR|breakdown_rate|0.0": [
+   1173.228,
+   0.0
+  ],
+  "CR|breakdown_rate|0.5": [
+   1526.356,
+   0.0
+  ],
+  "CR|breakdown_rate|1.0": [
+   1746.4379999999999,
+   0.0
+  ],
+  "CR|breakdown_rate|2.0": [
+   2042.918,
+   0.0
+  ],
+  "CR|breakdown_rate|3.0": [
+   2231.132,
+   0.0
+  ],
+  "CR|breakdown_rate|4.0": [
+   2372.038,
+   0.0
+  ],
+  "CR|n_new_jobs|0.0": [
+   1173.228,
+   0.0
+  ],
+  "CR|n_new_jobs|2.0": [
+   1405.612,
+   0.0
+  ],
+  "CR|n_new_jobs|4.0": [
+   1577.1779999999999,
+   0.0
+  ],
+  "CR|n_new_jobs|6.0": [
+   1759.524,
+   0.0
+  ],
+  "CR|n_new_jobs|8.0": [
+   2023.172,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.0": [
+   1173.228,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.1": [
+   1189.4,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.2": [
+   1193.712,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.3": [
+   1239.07,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.5": [
+   1333.398,
+   0.0
+  ],
+  "CR|proc_noise_cv|0.7": [
+   1430.808,
+   0.0
+  ],
+  "EDD|breakdown_rate|0.0": [
+   1224.298,
+   0.0
+  ],
+  "EDD|breakdown_rate|0.5": [
+   1526.484,
+   0.0
+  ],
+  "EDD|breakdown_rate|1.0": [
+   1758.524,
+   0.0
+  ],
+  "EDD|breakdown_rate|2.0": [
+   2082.67,
+   0.0
+  ],
+  "EDD|breakdown_rate|3.0": [
+   2245.2960000000003,
+   0.0
+  ],
+  "EDD|breakdown_rate|4.0": [
+   2351.166,
+   0.0
+  ],
+  "EDD|n_new_jobs|0.0": [
+   1224.298,
+   0.0
+  ],
+  "EDD|n_new_jobs|2.0": [
+   1440.896,
+   0.0
+  ],
+  "EDD|n_new_jobs|4.0": [
+   1628.634,
+   0.0
+  ],
+  "EDD|n_new_jobs|6.0": [
+   1835.224,
+   0.0
+  ],
+  "EDD|n_new_jobs|8.0": [
+   2058.53,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.0": [
+   1224.298,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.1": [
+   1217.07,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.2": [
+   1234.292,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.3": [
+   1268.298,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.5": [
+   1338.274,
+   0.0
+  ],
+  "EDD|proc_noise_cv|0.7": [
+   1426.7220000000002,
+   0.0
+  ],
+  "FIFO|breakdown_rate|0.0": [
+   1161.28,
+   0.0
+  ],
+  "FIFO|breakdown_rate|0.5": [
+   1510.0479999999998,
+   0.0
+  ],
+  "FIFO|breakdown_rate|1.0": [
+   1681.2279999999998,
+   0.0
+  ],
+  "FIFO|breakdown_rate|2.0": [
+   1999.922,
+   0.0
+  ],
+  "FIFO|breakdown_rate|3.0": [
+   2197.098,
+   0.0
+  ],
+  "FIFO|breakdown_rate|4.0": [
+   2317.4120000000003,
+   0.0
+  ],
+  "FIFO|n_new_jobs|0.0": [
+   1161.28,
+   0.0
+  ],
+  "FIFO|n_new_jobs|2.0": [
+   1375.484,
+   0.0
+  ],
+  "FIFO|n_new_jobs|4.0": [
+   1550.174,
+   0.0
+  ],
+  "FIFO|n_new_jobs|6.0": [
+   1749.5120000000002,
+   0.0
+  ],
+  "FIFO|n_new_jobs|8.0": [
+   2003.5620000000001,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.0": [
+   1161.28,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.1": [
+   1160.498,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.2": [
+   1187.528,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.3": [
+   1206.952,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.5": [
+   1270.242,
+   0.0
+  ],
+  "FIFO|proc_noise_cv|0.7": [
+   1359.786,
+   0.0
+  ],
+  "GNN-BC (no RL)|breakdown_rate|0.0": [
+   1087.7692000000002,
+   6.834364432776463
+  ],
+  "GNN-BC (no RL)|breakdown_rate|0.5": [
+   1423.772,
+   3.891974563123383
+  ],
+  "GNN-BC (no RL)|breakdown_rate|1.0": [
+   1627.8092000000001,
+   7.598231320511382
+  ],
+  "GNN-BC (no RL)|breakdown_rate|2.0": [
+   1948.0944,
+   13.493322378124814
+  ],
+  "GNN-BC (no RL)|breakdown_rate|3.0": [
+   2120.7316,
+   2.461957107668556
+  ],
+  "GNN-BC (no RL)|breakdown_rate|4.0": [
+   2253.5027999999998,
+   14.530678827914217
+  ],
+  "GNN-BC (no RL)|n_new_jobs|0.0": [
+   1087.7692000000002,
+   6.834364432776463
+  ],
+  "GNN-BC (no RL)|n_new_jobs|2.0": [
+   1283.3592,
+   10.957579075690033
+  ],
+  "GNN-BC (no RL)|n_new_jobs|4.0": [
+   1443.6768,
+   7.488221898421611
+  ],
+  "GNN-BC (no RL)|n_new_jobs|6.0": [
+   1597.5048000000002,
+   9.863235128496166
+  ],
+  "GNN-BC (no RL)|n_new_jobs|8.0": [
+   1791.5331999999999,
+   13.106249852646615
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.0": [
+   1087.7692000000002,
+   6.834364432776463
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.1": [
+   1095.5376,
+   5.439190638321045
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.2": [
+   1113.5104,
+   6.563158904064495
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.3": [
+   1143.7372,
+   8.249424295064486
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.5": [
+   1233.6,
+   5.7600175346955735
+  ],
+  "GNN-BC (no RL)|proc_noise_cv|0.7": [
+   1325.4572,
+   7.485055457376383
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|0.0": [
+   1082.6183999999998,
+   5.176028863907121
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|0.5": [
+   1409.4764,
+   5.4014259969011995
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|1.0": [
+   1617.4112,
+   6.746153066748477
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|2.0": [
+   1922.7732,
+   8.088959463367265
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|3.0": [
+   2111.852,
+   13.556950394539394
+  ],
+  "GNN-PPO (proposed)|breakdown_rate|4.0": [
+   2234.6148000000003,
+   8.21443931135886
+  ],
+  "GNN-PPO (proposed)|n_new_jobs|0.0": [
+   1082.6183999999998,
+   5.176028863907121
+  ],
+  "GNN-PPO (proposed)|n_new_jobs|2.0": [
+   1271.3288,
+   10.32170524671188
+  ],
+  "GNN-PPO (proposed)|n_new_jobs|4.0": [
+   1439.4208,
+   10.605055832007743
+  ],
+  "GNN-PPO (proposed)|n_new_jobs|6.0": [
+   1609.1496000000002,
+   7.829413694524011
+  ],
+  "GNN-PPO (proposed)|n_new_jobs|8.0": [
+   1829.6224000000002,
+   11.366111155535933
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.0": [
+   1082.6183999999998,
+   5.176028863907121
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.1": [
+   1085.7772,
+   4.418191621014261
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.2": [
+   1102.2,
+   6.4741048802132095
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.3": [
+   1135.8799999999999,
+   6.879026529967727
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.5": [
+   1210.7228,
+   13.413429807472808
+  ],
+  "GNN-PPO (proposed)|proc_noise_cv|0.7": [
+   1307.8324,
+   7.381305358810158
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|0.0": [
+   1078.0028,
+   7.457081547093268
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|0.5": [
+   1405.4696,
+   6.533461777648917
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|1.0": [
+   1621.784,
+   10.258026223401844
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|2.0": [
+   1924.8108,
+   10.873530668554631
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|3.0": [
+   2113.514,
+   7.526467830264109
+  ],
+  "MLP-PPO (no GNN)|breakdown_rate|4.0": [
+   2246.0664,
+   8.076211661416558
+  ],
+  "MLP-PPO (no GNN)|n_new_jobs|0.0": [
+   1078.0028,
+   7.457081547093268
+  ],
+  "MLP-PPO (no GNN)|n_new_jobs|2.0": [
+   1283.6772,
+   9.654910419056154
+  ],
+  "MLP-PPO (no GNN)|n_new_jobs|4.0": [
+   1446.6776,
+   18.751549930605727
+  ],
+  "MLP-PPO (no GNN)|n_new_jobs|6.0": [
+   1626.2804,
+   21.23454687060683
+  ],
+  "MLP-PPO (no GNN)|n_new_jobs|8.0": [
+   1834.1164,
+   21.67751638910699
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.0": [
+   1078.0028,
+   7.457081547093268
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.1": [
+   1082.516,
+   6.875451548807565
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.2": [
+   1111.4236,
+   4.873088630427363
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.3": [
+   1136.8916000000002,
+   5.1263949126066874
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.5": [
+   1209.9068,
+   1.5521266700884906
+  ],
+  "MLP-PPO (no GNN)|proc_noise_cv|0.7": [
+   1311.566,
+   7.96654806048394
+  ],
+  "MOR|breakdown_rate|0.0": [
+   1125.154,
+   0.0
+  ],
+  "MOR|breakdown_rate|0.5": [
+   1471.368,
+   0.0
+  ],
+  "MOR|breakdown_rate|1.0": [
+   1650.906,
+   0.0
+  ],
+  "MOR|breakdown_rate|2.0": [
+   1958.342,
+   0.0
+  ],
+  "MOR|breakdown_rate|3.0": [
+   2177.688,
+   0.0
+  ],
+  "MOR|breakdown_rate|4.0": [
+   2275.986,
+   0.0
+  ],
+  "MOR|n_new_jobs|0.0": [
+   1125.154,
+   0.0
+  ],
+  "MOR|n_new_jobs|2.0": [
+   1327.342,
+   0.0
+  ],
+  "MOR|n_new_jobs|4.0": [
+   1532.7279999999998,
+   0.0
+  ],
+  "MOR|n_new_jobs|6.0": [
+   1718.826,
+   0.0
+  ],
+  "MOR|n_new_jobs|8.0": [
+   2007.5739999999998,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.0": [
+   1125.154,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.1": [
+   1124.906,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.2": [
+   1137.712,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.3": [
+   1180.9260000000002,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.5": [
+   1263.118,
+   0.0
+  ],
+  "MOR|proc_noise_cv|0.7": [
+   1347.358,
+   0.0
+  ],
+  "MWKR|breakdown_rate|0.0": [
+   1125.286,
+   0.0
+  ],
+  "MWKR|breakdown_rate|0.5": [
+   1476.714,
+   0.0
+  ],
+  "MWKR|breakdown_rate|1.0": [
+   1674.328,
+   0.0
+  ],
+  "MWKR|breakdown_rate|2.0": [
+   1987.496,
+   0.0
+  ],
+  "MWKR|breakdown_rate|3.0": [
+   2159.366,
+   0.0
+  ],
+  "MWKR|breakdown_rate|4.0": [
+   2305.516,
+   0.0
+  ],
+  "MWKR|n_new_jobs|0.0": [
+   1125.286,
+   0.0
+  ],
+  "MWKR|n_new_jobs|2.0": [
+   1355.996,
+   0.0
+  ],
+  "MWKR|n_new_jobs|4.0": [
+   1568.41,
+   0.0
+  ],
+  "MWKR|n_new_jobs|6.0": [
+   1785.296,
+   0.0
+  ],
+  "MWKR|n_new_jobs|8.0": [
+   2084.984,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.0": [
+   1125.286,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.1": [
+   1130.958,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.2": [
+   1150.046,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.3": [
+   1189.968,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.5": [
+   1282.654,
+   0.0
+  ],
+  "MWKR|proc_noise_cv|0.7": [
+   1368.36,
+   0.0
+  ],
+  "Random|breakdown_rate|0.0": [
+   1212.0192,
+   7.991490173928774
+  ],
+  "Random|breakdown_rate|0.5": [
+   1519.2027999999998,
+   7.2907030662344186
+  ],
+  "Random|breakdown_rate|1.0": [
+   1725.2872,
+   21.789216213531034
+  ],
+  "Random|breakdown_rate|2.0": [
+   2029.9068,
+   7.993776654372998
+  ],
+  "Random|breakdown_rate|3.0": [
+   2230.3112,
+   9.469053236728689
+  ],
+  "Random|breakdown_rate|4.0": [
+   2352.6916,
+   19.9578136277499
+  ],
+  "Random|n_new_jobs|0.0": [
+   1195.9692,
+   8.595265976105537
+  ],
+  "Random|n_new_jobs|2.0": [
+   1406.0304,
+   10.526763738205606
+  ],
+  "Random|n_new_jobs|4.0": [
+   1601.2563999999998,
+   11.485935869575423
+  ],
+  "Random|n_new_jobs|6.0": [
+   1806.02,
+   9.60001739581758
+  ],
+  "Random|n_new_jobs|8.0": [
+   2055.2552,
+   26.118694439041146
+  ],
+  "Random|proc_noise_cv|0.0": [
+   1200.696,
+   18.233594653825154
+  ],
+  "Random|proc_noise_cv|0.1": [
+   1217.2788,
+   10.436160175083526
+  ],
+  "Random|proc_noise_cv|0.2": [
+   1226.2712,
+   13.456945760461297
+  ],
+  "Random|proc_noise_cv|0.3": [
+   1259.6456,
+   9.883773510152933
+  ],
+  "Random|proc_noise_cv|0.5": [
+   1322.1116,
+   14.152069770885088
+  ],
+  "Random|proc_noise_cv|0.7": [
+   1420.8331999999998,
+   15.337186091327178
+  ],
+  "SPT|breakdown_rate|0.0": [
+   1162.4360000000001,
+   0.0
+  ],
+  "SPT|breakdown_rate|0.5": [
+   1472.0539999999999,
+   0.0
+  ],
+  "SPT|breakdown_rate|1.0": [
+   1642.2939999999999,
+   0.0
+  ],
+  "SPT|breakdown_rate|2.0": [
+   1950.0479999999998,
+   0.0
+  ],
+  "SPT|breakdown_rate|3.0": [
+   2145.402,
+   0.0
+  ],
+  "SPT|breakdown_rate|4.0": [
+   2272.782,
+   0.0
+  ],
+  "SPT|n_new_jobs|0.0": [
+   1162.4360000000001,
+   0.0
+  ],
+  "SPT|n_new_jobs|2.0": [
+   1328.106,
+   0.0
+  ],
+  "SPT|n_new_jobs|4.0": [
+   1495.664,
+   0.0
+  ],
+  "SPT|n_new_jobs|6.0": [
+   1669.842,
+   0.0
+  ],
+  "SPT|n_new_jobs|8.0": [
+   1878.55,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.0": [
+   1162.4360000000001,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.1": [
+   1167.36,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.2": [
+   1179.568,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.3": [
+   1198.778,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.5": [
+   1268.056,
+   0.0
+  ],
+  "SPT|proc_noise_cv|0.7": [
+   1357.374,
+   0.0
+  ]
+ },
+ "benchmark_all": {
+  "Ablation: disjunctive graph": [
+   16.32234518315795,
+   0.985388439990559
+  ],
+  "Ablation: static training": [
+   15.297987525247663,
+   0.435694444289182
+  ],
+  "CR": [
+   29.540071929225387,
+   0.0
+  ],
+  "EDD": [
+   35.6987609259365,
+   0.0
+  ],
+  "FIFO": [
+   26.24658540318338,
+   0.0
+  ],
+  "GNN-BC (no RL)": [
+   16.382922671540125,
+   0.4399680051837356
+  ],
+  "GNN-PPO (proposed)": [
+   16.79022921259968,
+   0.3262304865876601
+  ],
+  "MLP-PPO (no GNN)": [
+   18.488953446141473,
+   0.5144860993854966
+  ],
+  "MOR": [
+   21.57170590613035,
+   0.0
+  ],
+  "MWKR": [
+   19.777492068805174,
+   0.0
+  ],
+  "Random": [
+   29.40946059990904,
+   0.5674878092514755
+  ],
+  "SPT": [
+   25.609366375036203,
+   0.0
+  ]
+ },
+ "benchmark_n": 152,
+ "benchmark_taillard": {
+  "Ablation: disjunctive graph|15x15": [
+   17.09347751220401,
+   1.1333467088318567
+  ],
+  "Ablation: disjunctive graph|20x15": [
+   20.580124837117648,
+   1.825488864560986
+  ],
+  "Ablation: disjunctive graph|20x20": [
+   19.08695701127808,
+   0.5940683245794761
+  ],
+  "Ablation: disjunctive graph|30x15": [
+   20.488796991661424,
+   1.0101102087481155
+  ],
+  "Ablation: disjunctive graph|30x20": [
+   22.104965457188435,
+   1.1758934387823952
+  ],
+  "Ablation: disjunctive graph|50x15": [
+   11.670782450029142,
+   1.2472926413416714
+  ],
+  "Ablation: disjunctive graph|50x20": [
+   13.220188071856972,
+   0.9289586717643875
+  ],
+  "Ablation: static training|15x15": [
+   18.366132464653706,
+   1.6033954687098722
+  ],
+  "Ablation: static training|20x15": [
+   18.284531438077956,
+   1.1494428784179784
+  ],
+  "Ablation: static training|20x20": [
+   19.57501308782367,
+   0.8932120563581206
+  ],
+  "Ablation: static training|30x15": [
+   19.357916393789278,
+   1.2249067787488488
+  ],
+  "Ablation: static training|30x20": [
+   20.642727602613995,
+   1.190033991342939
+  ],
+  "Ablation: static training|50x15": [
+   10.979091137524241,
+   0.9349275980471845
+  ],
+  "Ablation: static training|50x20": [
+   13.225248836006623,
+   1.0281769906606504
+  ],
+  "CR|15x15": [
+   34.276876390382284,
+   0.0
+  ],
+  "CR|20x15": [
+   38.19607126299304,
+   0.0
+  ],
+  "CR|20x20": [
+   38.970250511377586,
+   0.0
+  ],
+  "CR|30x15": [
+   34.25710768476168,
+   0.0
+  ],
+  "CR|30x20": [
+   46.45144497735129,
+   0.0
+  ],
+  "CR|50x15": [
+   20.486928657450463,
+   0.0
+  ],
+  "CR|50x20": [
+   27.68359951641661,
+   0.0
+  ],
+  "EDD|15x15": [
+   40.79520898396927,
+   0.0
+  ],
+  "EDD|20x15": [
+   42.38431892106192,
+   0.0
+  ],
+  "EDD|20x20": [
+   37.494246996596964,
+   0.0
+  ],
+  "EDD|30x15": [
+   45.916123251119565,
+   0.0
+  ],
+  "EDD|30x20": [
+   52.813203550353684,
+   0.0
+  ],
+  "EDD|50x15": [
+   33.18176470310224,
+   0.0
+  ],
+  "EDD|50x20": [
+   41.15502917294143,
+   0.0
+  ],
+  "FIFO|15x15": [
+   23.9366160722652,
+   0.0
+  ],
+  "FIFO|20x15": [
+   31.320706794361467,
+   0.0
+  ],
+  "FIFO|20x20": [
+   27.179582689019078,
+   0.0
+  ],
+  "FIFO|30x15": [
+   31.00670760838717,
+   0.0
+  ],
+  "FIFO|30x20": [
+   30.425569878111713,
+   0.0
+  ],
+  "FIFO|50x15": [
+   20.67484802916431,
+   0.0
+  ],
+  "FIFO|50x20": [
+   23.93268569984547,
+   0.0
+  ],
+  "GNN-BC (no RL)|15x15": [
+   19.511571285864797,
+   1.794663545626338
+  ],
+  "GNN-BC (no RL)|20x15": [
+   19.655551994122053,
+   1.3921748788672548
+  ],
+  "GNN-BC (no RL)|20x20": [
+   20.89028156808861,
+   0.9648736108109249
+  ],
+  "GNN-BC (no RL)|30x15": [
+   21.399061176276266,
+   1.2887201855506603
+  ],
+  "GNN-BC (no RL)|30x20": [
+   25.11886625491956,
+   2.450071559401451
+  ],
+  "GNN-BC (no RL)|50x15": [
+   11.292701874806713,
+   0.41782203747019475
+  ],
+  "GNN-BC (no RL)|50x20": [
+   16.632960471445124,
+   1.2651364259925983
+  ],
+  "GNN-PPO (proposed)|15x15": [
+   18.571319026301083,
+   0.8137462782745323
+  ],
+  "GNN-PPO (proposed)|20x15": [
+   19.74644353208273,
+   0.8059115317490744
+  ],
+  "GNN-PPO (proposed)|20x20": [
+   21.464538994597515,
+   1.4471493545534424
+  ],
+  "GNN-PPO (proposed)|30x15": [
+   20.936592432311038,
+   2.1304679539659963
+  ],
+  "GNN-PPO (proposed)|30x20": [
+   21.5494006135689,
+   1.0018876938353758
+  ],
+  "GNN-PPO (proposed)|50x15": [
+   12.401738240858174,
+   0.5135301964500688
+  ],
+  "GNN-PPO (proposed)|50x20": [
+   13.373826835816846,
+   0.31571215579346806
+  ],
+  "MLP-PPO (no GNN)|15x15": [
+   17.33842210931349,
+   0.6152402770092658
+  ],
+  "MLP-PPO (no GNN)|20x15": [
+   21.908414809489447,
+   1.430551524794731
+  ],
+  "MLP-PPO (no GNN)|20x20": [
+   20.23065476576688,
+   0.961352215467021
+  ],
+  "MLP-PPO (no GNN)|30x15": [
+   22.70729909894872,
+   0.42406909648085456
+  ],
+  "MLP-PPO (no GNN)|30x20": [
+   23.313333839322365,
+   0.6340467307155623
+  ],
+  "MLP-PPO (no GNN)|50x15": [
+   15.896458447749641,
+   0.9011885803599534
+  ],
+  "MLP-PPO (no GNN)|50x20": [
+   15.453670453991531,
+   0.8402460564898143
+  ],
+  "MOR|15x15": [
+   20.532302207214876,
+   0.0
+  ],
+  "MOR|20x15": [
+   23.460827288777125,
+   0.0
+  ],
+  "MOR|20x20": [
+   21.502566606881533,
+   0.0
+  ],
+  "MOR|30x15": [
+   22.64089763088871,
+   0.0
+  ],
+  "MOR|30x20": [
+   24.27532534262034,
+   0.0
+  ],
+  "MOR|50x15": [
+   17.366117357582972,
+   0.0
+  ],
+  "MOR|50x20": [
+   17.684315355547763,
+   0.0
+  ],
+  "MWKR|15x15": [
+   19.152318878891236,
+   0.0
+  ],
+  "MWKR|20x15": [
+   23.25652148365348,
+   0.0
+  ],
+  "MWKR|20x20": [
+   21.60655425545962,
+   0.0
+  ],
+  "MWKR|30x15": [
+   23.721747949341264,
+   0.0
+  ],
+  "MWKR|30x20": [
+   24.508652452293724,
+   0.0
+  ],
+  "MWKR|50x15": [
+   16.85980603640396,
+   0.0
+  ],
+  "MWKR|50x20": [
+   17.94668418306393,
+   0.0
+  ],
+  "Random|15x15": [
+   29.48061700416728,
+   2.1921871367937853
+  ],
+  "Random|20x15": [
+   36.67472413122713,
+   4.612444329720324
+  ],
+  "Random|20x20": [
+   34.63936412154083,
+   1.587679399014756
+  ],
+  "Random|30x15": [
+   36.37355732338346,
+   2.231142076788072
+  ],
+  "Random|30x20": [
+   37.937813236841656,
+   1.9818342238981237
+  ],
+  "Random|50x15": [
+   24.69535451769329,
+   1.3188425756218003
+  ],
+  "Random|50x20": [
+   29.99238094960011,
+   1.5222891704180508
+  ],
+  "SPT|15x15": [
+   25.88879873259011,
+   0.0
+  ],
+  "SPT|20x15": [
+   32.7169357304363,
+   0.0
+  ],
+  "SPT|20x20": [
+   27.529618860957136,
+   0.0
+  ],
+  "SPT|30x15": [
+   35.0590121754051,
+   0.0
+  ],
+  "SPT|30x20": [
+   33.72327399726204,
+   0.0
+  ],
+  "SPT|50x15": [
+   24.108948917317385,
+   0.0
+  ],
+  "SPT|50x20": [
+   25.53963324961882,
+   0.0
+  ]
+ },
+ "training_cost": [
+  {
+   "method": "abl_disjunctive",
+   "train_wall_s": 6282.811627674103,
+   "train_wall_std": 47.972495008768455,
+   "runs": 5,
+   "params": 128514.0
+  },
+  {
+   "method": "abl_static",
+   "train_wall_s": 5943.135201787949,
+   "train_wall_std": 967.501216139124,
+   "runs": 5,
+   "params": 153666.0
+  },
+  {
+   "method": "gnn_bc",
+   "train_wall_s": 3004.9233305454254,
+   "train_wall_std": 38.27026415807104,
+   "runs": 5,
+   "params": NaN
+  },
+  {
+   "method": "gnn_ppo",
+   "train_wall_s": 5566.507372903824,
+   "train_wall_std": 1008.7418725127303,
+   "runs": 5,
+   "params": 153666.0
+  },
+  {
+   "method": "mlp_ppo",
+   "train_wall_s": 1025.7852482795715,
+   "train_wall_std": 101.28866791884141,
+   "runs": 5,
+   "params": 68738.0
+  }
+ ],
+ "runtime": [
+  {
+   "method": "MWKR",
+   "device": "cpu",
+   "size": "10x10",
+   "s_per_instance": 0.0057994000002508,
+   "ms_per_decision": 0.1518167539332696
+  },
+  {
+   "method": "CR",
+   "device": "cpu",
+   "size": "10x10",
+   "s_per_instance": 0.0063186599996697,
+   "ms_per_decision": 0.17551833332416
+  },
+  {
+   "method": "GNN-PPO (proposed)",
+   "device": "cpu",
+   "size": "10x10",
+   "s_per_instance": 0.2978834199988341,
+   "ms_per_decision": 8.81311893487675
+  },
+  {
+   "method": "MLP-PPO (no GNN)",
+   "device": "cpu",
+   "size": "10x10",
+   "s_per_instance": 0.076138780000474,
+   "ms_per_decision": 1.972507253898292
+  },
+  {
+   "method": "Ablation: disjunctive graph",
+   "device": "cpu",
+   "size": "10x10",
+   "s_per_instance": 0.2595947000008891,
+   "ms_per_decision": 7.546357558165382
+  },
+  {
+   "method": "MWKR",
+   "device": "cpu",
+   "size": "20x15",
+   "s_per_instance": 0.0200785599998198,
+   "ms_per_decision": 0.1580988976363767
+  },
+  {
+   "method": "CR",
+   "device": "cpu",
+   "size": "20x15",
+   "s_per_instance": 0.0204619800002546,
+   "ms_per_decision": 0.1788634615406879
+  },
+  {
+   "method": "GNN-PPO (proposed)",
+   "device": "cpu",
+   "size": "20x15",
+   "s_per_instance": 1.1765146800004005,
+   "ms_per_decision": 9.064057627121729
+  },
+  {
+   "method": "MLP-PPO (no GNN)",
+   "device": "cpu",
+   "size": "20x15",
+   "s_per_instance": 0.2890076000010594,
+   "ms_per_decision": 2.2543494539864235
+  },
+  {
+   "method": "Ablation: disjunctive graph",
+   "device": "cpu",
+   "size": "20x15",
+   "s_per_instance": 1.2060741000001145,
+   "ms_per_decision": 9.192637957317944
+  },
+  {
+   "method": "MWKR",
+   "device": "cpu",
+   "size": "30x20",
+   "s_per_instance": 0.048700899999676,
+   "ms_per_decision": 0.1799737620091502
+  },
+  {
+   "method": "CR",
+   "device": "cpu",
+   "size": "30x20",
+   "s_per_instance": 0.0484536199997819,
+   "ms_per_decision": 0.2163108035704551
+  },
+  {
+   "method": "GNN-PPO (proposed)",
+   "device": "cpu",
+   "size": "30x20",
+   "s_per_instance": 2.8786035200006155,
+   "ms_per_decision": 10.945260532321733
+  },
+  {
+   "method": "MLP-PPO (no GNN)",
+   "device": "cpu",
+   "size": "30x20",
+   "s_per_instance": 0.779017880000174,
+   "ms_per_decision": 2.94413408919189
+  },
+  {
+   "method": "Ablation: disjunctive graph",
+   "device": "cpu",
+   "size": "30x20",
+   "s_per_instance": 3.339451899998676,
+   "ms_per_decision": 12.601705283013873
+  },
+  {
+   "method": "MWKR",
+   "device": "cpu",
+   "size": "50x20",
+   "s_per_instance": 0.1003162799999699,
+   "ms_per_decision": 0.1685421370967237
+  },
+  {
+   "method": "CR",
+   "device": "cpu",
+   "size": "50x20",
+   "s_per_instance": 0.1033881600000313,
+   "ms_per_decision": 0.190542130482918
+  },
+  {
+   "method": "GNN-PPO (proposed)",
+   "device": "cpu",
+   "size": "50x20",
+   "s_per_instance": 7.4209789799992,
+   "ms_per_decision": 12.082349365026374
+  },
+  {
+   "method": "MLP-PPO (no GNN)",
+   "device": "cpu",
+   "size": "50x20",
+   "s_per_instance": 2.07133518000046,
+   "ms_per_decision": 3.4000905778077155
+  },
+  {
+   "method": "Ablation: disjunctive graph",
+   "device": "cpu",
+   "size": "50x20",
+   "s_per_instance": 12.791931379999731,
+   "ms_per_decision": 19.943765793576134
+  }
+ ]
+}

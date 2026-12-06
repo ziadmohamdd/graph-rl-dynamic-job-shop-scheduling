@@ -1,0 +1,7 @@
+{
+  "train_wall_s": 6287.329534292221,
+  "best_val_return": -8.074427969425452,
+  "updates": 195,
+  "decisions": 199680,
+  "params": 128514
+}

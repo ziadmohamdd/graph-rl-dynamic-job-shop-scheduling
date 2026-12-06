@@ -1,0 +1,13 @@
+Method,static,breakdown,noise,arrival,combined
+FIFO,nan,56.6,nan,nan,84.4
+SPT,nan,41.5,nan,nan,68.2
+MWKR,nan,58.8,nan,nan,95.1
+MOR,nan,56.7,nan,nan,84.2
+EDD,nan,51.3,nan,nan,80.0
+CR,nan,53.1,nan,nan,83.1
+Random,nan,52.8 ± 1.9,nan,nan,84.0 ± 2.0
+MLP-PPO (no GNN),nan,49.8 ± 0.8,nan,nan,78.8 ± 3.2
+GNN-BC (no RL),nan,53.2 ± 1.5,nan,nan,82.0 ± 1.3
+Ablation: disjunctive graph,nan,45.5 ± 1.3,nan,nan,75.2 ± 1.2
+Ablation: static training,nan,48.5 ± 1.6,nan,nan,76.8 ± 3.5
+GNN-PPO (proposed),nan,48.0 ± 0.9,nan,nan,76.0 ± 2.7

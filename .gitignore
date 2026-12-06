@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Large, regenerable data (built by scripts/run_all.py / scripts/train.py)
+data/expert_dataset.pkl
+
+# Training logs (stdout of each run)
+logs/
+
+# Assignment handout (course material, not part of the project)
+Microsoft Word GNN_RL_Undergraduate_Project_Assignment.docx
+
+# Office lock / temp files
+~$*
+*.tmp
+RUNNING.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

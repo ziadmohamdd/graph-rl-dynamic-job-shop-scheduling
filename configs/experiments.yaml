@@ -1,0 +1,39 @@
+# Hyper-parameters for every learned method. All PPO methods share the SAME values and
+# the SAME training budget (fair comparison); only the encoder / training distribution
+# differs (see scripts/train.py METHODS). Values were fixed before running the test
+# suites; only the validation set (seeds 900000+) was used for checkpoint selection.
+
+device: cpu          # all reported runs used the CPU (graphs are small)
+seeds: [0, 1, 2, 3, 4]
+
+ppo:
+  total_decisions: 200000   # agent decisions per run (forced moves are not counted)
+  n_envs: 16
+  rollout_len: 64           # 16 x 64 = 1024 transitions per update
+  epochs: 4
+  minibatch: 256
+  lr: 0.0003                # linearly annealed to 0
+  gamma: 1.0                # finite episodes, undiscounted makespan objective
+  gae_lambda: 0.95
+  clip: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  hidden: 64
+  layers: 3
+  heads: 2
+  tardiness_weight: 0.1     # lambda in the reward (calibrated on training distribution)
+  n_min: 8                  # training instance sizes: n ~ U{8..15}, m ~ U{5..min(10,n)}
+  n_max: 15
+  m_min: 5
+  m_max: 10
+  eval_every: 10
+
+bc:
+  instances: 500            # CP-SAT expert episodes
+  cpsat_time_limit: 5.0     # seconds per instance
+  cpsat_workers: 2          # CP-SAT threads per instance
+  procs: 2                  # instances solved in parallel
+  epochs: 30
+  batch: 256
+  lr: 0.001

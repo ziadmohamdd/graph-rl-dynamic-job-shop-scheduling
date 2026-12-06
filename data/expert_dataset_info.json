@@ -1,0 +1,8 @@
+{
+  "instances": 500,
+  "decisions": 19193,
+  "time_limit": 5.0,
+  "workers": 2,
+  "optimal_frac": 0.368,
+  "wall_s": 941.4083859920502
+}
